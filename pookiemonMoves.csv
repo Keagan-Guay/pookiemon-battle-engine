@@ -1,0 +1,193 @@
+name,power,accuracy,category,move_type,stats,effect,chance,amount,target
+Bug Buzz,90,100,Special,Bug,sp_defense,,10,-1,enemy
+Megahorn,120,85,Physical,Bug,,,,,
+X-Scissor,80,100,Physical,Bug,,,,,
+Steamroller,65,100,Physical,Bug,,,,,
+Struggle Bug,50,100,Special,Bug,sp_attack,,100,-1,enemy
+Assurance,60,100,Physical,Dark,,,,,
+Bite,60,100,Physical,Dark,,,,,
+Crunch,80,100,Physical,Dark,defense,,20,-1,enemy
+Fake Tears,0,100,Status,Dark,sp_defense,,100,-2,enemy
+Feint,30,100,Physical,Dark,,,,,
+Knock Off,65,100,Physical,Dark,,,,,
+Nasty Plot,0,999,Status,Dark,sp_attack,,100,2,player
+Night Slash,70,100,Physical,Dark,,,,,
+Dark Pulse,80,100,Special,Dark,,,,,
+Dragon Breath,60,100,Special,Dragon,,paralysis,30,,enemy
+Dragon Claw,80,100,Physical,Dragon,,,,,
+Dragon Pulse,85,100,Special,Dragon,,,,,
+Dragon Rush,100,75,Physical,Dragon,,,,,
+Dragon Tail,60,90,Physical,Dragon,,,,,
+Twister,40,100,Special,Dragon,,,,,
+Cooked,40,100,Special,Dragon,,burn,100,,enemy
+I Dont Respond,110,80,Physical,Dragon,defense,,100,-1,enemy
+Charge,0,999,Status,Electric,sp_defense,,100,1,player
+Discharge,80,100,Special,Electric,,paralysis,30,,enemy
+Shock Wave,60,999,Special,Electric,,,,,
+Spark,65,100,Physical,Electric,,paralysis,30,,enemy
+Thunder,110,70,Special,Electric,,paralysis,30,,enemy
+Thunder Fang,65,95,Physical,Electric,,paralysis,10,,enemy
+Thunder Punch,75,100,Physical,Electric,,paralysis,10,,enemy
+Thunder Shock,40,100,Special,Electric,,paralysis,10,,enemy
+Thunder Wave,0,90,Status,Electric,,paralysis,100,,enemy
+Thunderbolt,90,100,Special,Electric,,paralysis,10,,enemy
+Charge Beam,50,90,Special,Electric,sp_attack,,70,1,player
+Eerie Impulse,0,100,Status,Electric,attack,,100,-2,enemy
+Baby-Doll Eyes,0,999,Status,Fairy,attack,,100,-1,enemy
+Charm,0,100,Status,Fairy,attack,,100,-2,enemy
+Disarming Voice,40,999,Special,Fairy,,,,,
+Moonblast,95,100,Special,Fairy,sp_attack,,30,-1,enemy
+Play Rough,90,90,Physical,Fairy,attack,,10,-1,enemy
+Sweet Kiss,0,75,Status,Fairy,,confusion,100,,enemy
+Calm Cool Collected,0,100,Status,Fairy,,sleep,10,,enemy
+Thats Damn Mean,80,100,Special,Fairy,,confusion,100,,enemy
+Aura Sphere,80,999,Special,Fighting,,,,,
+Brick Break,75,100,Physical,Fighting,,,,,
+Cross Chop,100,80,Physical,Fighting,,,,,
+Drain Punch,75,100,Physical,Fighting,,heal,100,50,player
+Hammer Arm,100,90,Physical,Fighting,speed,,100,-1,player
+Low Sweep,65,100,Physical,Fighting,speed,,100,-1,enemy
+Mach Punch,40,100,Physical,Fighting,,,,,
+Storm Throw,90,100,Physical,Fighting,,,,,
+Superpower,120,100,Physical,Fighting,attack,,100,-1,player
+Vital Throw,70,999,Physical,Fighting,,,,,
+Ember,40,100,Special,Fire,,burn,10,,enemy
+Fire Blast,110,85,Special,Fire,,burn,10,,enemy
+Fire Fang,65,95,Physical,Fire,,burn,10,,enemy
+Fire Punch,75,100,Physical,Fire,,burn,10,,enemy
+Flame Wheel,60,100,Physical,Fire,,burn,10,,enemy
+Flamethrower,90,100,Special,Fire,,burn,10,,enemy
+Heat Wave,95,90,Special,Fire,,burn,10,,enemy
+Incinerate,60,100,Special,Fire,,,,,
+Inferno,100,50,Special,Fire,,burn,100,,enemy
+Lava Plume,80,100,Special,Fire,,burn,30,,enemy
+Will-O-Wisp,0,85,Status,Fire,,burn,100,,enemy
+Flame Charge,50,100,Physical,Fire,speed,,100,1,player
+Aerial Ace,60,999,Physical,Flying,,,,,
+Air Cutter,60,95,Special,Flying,,,,,
+Air Slash,75,95,Special,Flying,,,,,
+Drill Peck,80,100,Physical,Flying,,,,,
+Feather Dance,0,100,Status,Flying,attack,,100,-2,enemy
+Gust,40,100,Special,Flying,,,,,
+Hurricane,110,70,Special,Flying,,confusion,30,,enemy
+Peck,35,100,Physical,Flying,,,,,
+Pluck,60,100,Physical,Flying,,,,,
+Wing Attack,60,100,Physical,Flying,,,,,
+Astonish,30,100,Physical,Ghost,,,,,
+Confuse Ray,0,100,Status,Ghost,,confusion,100,,enemy
+Hex,65,100,Special,Ghost,,,,,
+Lick,30,100,Physical,Ghost,,paralysis,30,,enemy
+Shadow Punch,60,999,Physical,Ghost,,,,,
+Absorb,20,100,Special,Grass,,heal,100,50,player
+Giga Drain,75,100,Special,Grass,,heal,100,50,player
+Leaf Storm,130,90,Special,Grass,sp_attack,,100,-2,player
+Magical Leaf,60,999,Special,Grass,,,,,
+Mega Drain,40,100,Special,Grass,,heal,100,50,player
+Power Whip,120,85,Physical,Grass,,,,,
+Razor Leaf,55,95,Physical,Grass,,,,,
+Seed Bomb,80,100,Physical,Grass,,,,,
+Sleep Powder,0,75,Status,Grass,,sleep,100,,enemy
+Spore,0,100,Status,Grass,,sleep,100,,enemy
+Stun Spore,0,75,Status,Grass,,paralysis,100,,enemy
+Vine Whip,45,100,Physical,Grass,,,,,
+Bulldoze,60,100,Physical,Ground,speed,,100,-1,enemy
+Drill Run,80,95,Physical,Ground,,,,,
+Earth Power,90,100,Special,Ground,sp_defense,,10,-1,enemy
+High Horsepower,95,95,Physical,Ground,,,,,
+Mud Shot,55,95,Special,Ground,speed,,100,-1,enemy
+Earthquake,100,100,Physical,Ground,,,,,
+Aurora Beam,65,100,Special,Ice,attack,,10,-1,enemy
+Freeze-Dry,70,100,Special,Ice,,freeze,10,,enemy
+Ice Beam,90,100,Special,Ice,,freeze,10,,enemy
+Ice Fang,65,95,Physical,Ice,,freeze,10,,enemy
+Ice Punch,75,100,Physical,Ice,,freeze,10,,enemy
+Ice Shard,40,100,Physical,Ice,,,,,
+Powder Snow,40,100,Special,Ice,,freeze,10,,enemy
+Icy Wind,55,95,Special,Ice,speed,,100,-1,enemy
+Icicle Crash,85,95,Physical,Ice,,,,,
+Body Slam,85,100,Physical,Normal,,paralysis,30,,enemy
+Defense Curl,0,999,Status,Normal,defense,,100,1,player
+Echoed Voice,40,100,Special,Normal,,,,,
+Facade,70,100,Physical,Normal,,,,,
+Glare,0,100,Status,Normal,,paralysis,100,,enemy
+Growl,0,100,Status,Normal,attack,,100,-1,enemy
+Harden,0,999,Status,Normal,defense,,100,1,player
+Headbutt,70,100,Physical,Normal,,,,,
+Howl,0,999,Status,Normal,attack,,100,1,player
+Leer,0,100,Status,Normal,defense,,100,-1,enemy
+Mega Kick,120,75,Physical,Normal,,,,,
+Mega Punch,80,85,Physical,Normal,,,,,
+Pay Day,40,100,Physical,Normal,,,,,
+Pound,40,100,Physical,Normal,,,,,
+Quick Attack,40,100,Physical,Normal,,,,,
+Rapid Spin,50,100,Physical,Normal,speed,,100,1,player
+Retaliate,70,100,Physical,Normal,,,,,
+Round,60,100,Special,Normal,,,,,
+Scary Face,0,100,Status,Normal,speed,,100,-2,enemy
+Scratch,40,100,Physical,Normal,,,,,
+Screech,0,85,Status,Normal,defense,,100,-2,enemy
+Sing,0,55,Status,Normal,,sleep,100,,enemy
+Slam,80,75,Physical,Normal,,,,,
+Slash,70,100,Physical,Normal,,,,,
+Splash,0,999,Status,Normal,,,,,
+Stomp,65,100,Physical,Normal,,,,,
+Strength,80,100,Physical,Normal,,,,,
+Supersonic,0,55,Status,Normal,,confusion,100,,enemy
+Swift,60,999,Special,Normal,,,,,
+Swords Dance,0,999,Status,Normal,attack,,100,2,player
+Tackle,40,100,Physical,Normal,,,,,
+Tail Whip,0,100,Status,Normal,defense,,100,-1,enemy
+Vise Grip,55,100,Physical,Normal,,,,,
+Cut,50,95,Physical,Normal,,,,,
+Acid,40,100,Special,Poison,sp_defense,,33,-1,enemy
+Acid Armor,0,999,Status,Poison,defense,,100,2,player
+Acid Spray,40,100,Special,Poison,defense,,100,-1,enemy
+Cross Poison,70,100,Physical,Poison,,poison,10,,enemy
+Poison Fang,50,100,Physical,Poison,,poison,50,,enemy
+Poison Gas,0,90,Status,Poison,,poison,100,,enemy
+Poison Jab,80,100,Physical,Poison,,poison,30,,enemy
+Poison Powder,0,75,Status,Poison,,poison,100,,enemy
+Poison Sting,15,100,Physical,Poison,,poison,30,,enemy
+Sludge,65,100,Special,Poison,,poison,30,,enemy
+Sludge Bomb,90,100,Special,Poison,,poison,30,,enemy
+Sludge Wave,95,100,Special,Poison,,poison,10,,enemy
+Smog,30,70,Special,Poison,,poison,40,,enemy
+Toxic,0,90,Status,Poison,,poison,100,,enemy
+Venoshock,65,100,Special,Poison,,,,,
+Agility,0,999,Status,Psychic,speed,speed,100,2,player
+Amnesia,0,999,Status,Psychic,sp_defense,speed,100,2,player
+Confusion,50,100,Special,Psychic,,confusion,10,,enemy
+Extrasensory,80,100,Special,Psychic,,,,,
+Hypnosis,0,60,Status,Psychic,,sleep,100,,enemy
+Psybeam,65,100,Special,Psychic,,confusion,10,,enemy
+Psychic,90,100,Special,Psychic,sp_defense,,10,,enemy
+Psycho Cut,70,100,Physical,Psychic,,,,,
+Psyshock,80,100,Special,Psychic,,,,,
+Psystrike,100,100,Special,Psychic,,,,,
+Zen Headbutt,80,90,Physical,Psychic,,,,,
+Power Gem,80,100,Special,Rock,,,,,
+Rock Polish,0,999,Status,Rock,speed,,100,2,player
+Rock Slide,75,90,Physical,Rock,,,,,
+Rock Throw,50,90,Physical,Rock,,,,,
+Smack Down,50,100,Physical,Rock,,,,,
+Stone Edge,100,80,Physical,Rock,,,,,
+Iron Defense,0,999,Status,Steel,defense,,100,2,player
+Iron Head,80,100,Physical,Steel,,,,,
+Iron Tail,100,75,Physical,Steel,defense,,30,-1,enemy
+Metal Claw,50,95,Physical,Steel,attack,,10,,player
+Metal Sound,0,85,Status,Steel,sp_defense,,100,-2,enemy
+Meteor Mash,90,90,Physical,Steel,attack,,20,1,player
+Smart Strike,70,999,Physical,Steel,,,,,
+Flash Cannon,80,100,Special,Steel,sp_defense,,10,-1,enemy
+Aqua Jet,40,100,Physical,Water,,,,,
+Aqua Tail,90,90,Physical,Water,,,,,
+Bubble Beam,65,100,Special,Water,speed,,10,-1,enemy
+Hydro Pump,110,80,Special,Water,,,,,
+Liquidation,85,100,Physical,Water,defense,,20,-1,enemy
+Surf,90,100,Special,Water,,,,,
+Water Gun,40,100,Special,Water,,,,,
+Water Pulse,60,100,Special,Water,,confusion,20,,enemy
+Waterfall,80,100,Physical,Water,,,,,
+Withdraw,0,999,Status,Water,defense,,100,1,player
+Razor Shell,75,95,Physical,Water,defense,,50,-1,enemy
+-,0,999,,,,,,,
